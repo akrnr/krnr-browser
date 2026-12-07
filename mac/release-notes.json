@@ -1,6 +1,15 @@
 {
   "builds": [
     {
+      "build": 66,
+      "date": "2026-12-07",
+      "items": [
+        "Neuer Look nach dem Vorbild von Phi: Seitenleiste und Leiste in der getönten Farbe des Schemas, die Seite liegt als helle Karte mit Abstand daneben.",
+        "Aktiver Tab hell weiß bzw. im Dunkelmodus dunkel abgesetzt, Hover nur leicht getönt, Adressfeld als getönte Pille.",
+        "Neue Einstellung „Seite ohne Rahmen (randlos)“: die Seite liegt bündig am Fensterrand, die runden Ecken zur Seitenleiste bleiben."
+      ]
+    },
+    {
       "build": 65,
       "date": "2026-12-01",
       "items": [
