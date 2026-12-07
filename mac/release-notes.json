@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 67,
+      "date": "2026-12-07",
+      "items": [
+        "Der Download-Knopf steht jetzt dauerhaft unten in der Seitenleiste (Fortschritt und Download-Liste mit einem Klick). Ausblenden per Rechtsklick → „Lösen“."
+      ]
+    },
+    {
       "build": 66,
       "date": "2026-12-07",
       "items": [
