@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 68,
+      "date": "2026-12-08",
+      "items": [
+        "Neue Einstellung „Aktiver Tab fließt in die Seite“: der aktive Tab in der Seitenleiste nimmt die Farbe der Seite an und geht wie eine klassische Tab-Leiste nahtlos in sie über (standardmäßig aus)."
+      ]
+    },
+    {
       "build": 67,
       "date": "2026-12-07",
       "items": [
