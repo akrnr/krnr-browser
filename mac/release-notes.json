@@ -1,6 +1,14 @@
 {
   "builds": [
     {
+      "build": 69,
+      "date": "2026-12-09",
+      "items": [
+        "„Aktiver Tab fließt in die Seite“ nimmt jetzt die Farbe, die die Seite am Rand tatsächlich zeigt – im Dunkelmodus schließt der Tab dadurch sauber an die Seite an.",
+        "„Seite ohne Rahmen (randlos)“: die Seitenecken folgen jetzt dem Radius des Fensters und der zusätzliche Rahmenring fällt weg, die Außenkante läuft durchgehend."
+      ]
+    },
+    {
       "build": 68,
       "date": "2026-12-08",
       "items": [
