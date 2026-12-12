@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 70,
+      "date": "2026-12-12",
+      "items": [
+        "Aktualisiert auf Helium 0.23.1.1 mit Chromium 159.0.8154.58 (Sicherheits- und Stabilitätsupdates von Chromium und Helium)."
+      ]
+    },
+    {
       "build": 69,
       "date": "2026-12-09",
       "items": [
