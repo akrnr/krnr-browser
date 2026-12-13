@@ -1,6 +1,14 @@
 {
   "builds": [
     {
+      "build": 71,
+      "date": "2026-12-13",
+      "items": [
+        "Interne Überarbeitung: krnr-Code sauber von Chromium getrennt (Startseite, Seitenleiste, Tabs, Adress- und Werkzeugleiste) – keine sichtbaren Änderungen, aber schnellere und sicherere Updates.",
+        "Jedes Release startet vor dem Veröffentlichen die signierte App zur Probe."
+      ]
+    },
+    {
       "build": 70,
       "date": "2026-12-12",
       "items": [
