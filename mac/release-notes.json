@@ -1,6 +1,14 @@
 {
   "builds": [
     {
+      "build": 73,
+      "date": "2026-12-18",
+      "items": [
+        "Aktualisiert auf Helium 0.23.3.1 mit Chromium 159.0.8154.107 (Sicherheits- und Stabilitätsupdates).",
+        "Neue Theme-Option „Helium“: Heliums eigenes Farbschema. „Chromium-Standard“ zeigt jetzt Chromiums unveränderte Farben – wer den bisherigen Look behalten will, wählt „Helium“."
+      ]
+    },
+    {
       "build": 72,
       "date": "2026-12-17",
       "items": [
