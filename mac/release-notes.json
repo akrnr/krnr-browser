@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 74,
+      "date": "2026-12-18",
+      "items": [
+        "Helle Themes: Der Rahmen um die Pins und die Umrandung der Seite sind jetzt als dezente graue Linie sichtbar statt fast weiß."
+      ]
+    },
+    {
       "build": 73,
       "date": "2026-12-18",
       "items": [
