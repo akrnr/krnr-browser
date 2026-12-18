@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 72,
+      "date": "2026-12-17",
+      "items": [
+        "Absturz behoben: Mit „Aktiver Tab fließt in die Seite“ konnte der Browser abstürzen, wenn kurzzeitig kein Tab aktiv war (z. B. beim Schließen eines Fensters)."
+      ]
+    },
+    {
       "build": 71,
       "date": "2026-12-13",
       "items": [
