@@ -1,6 +1,15 @@
 {
   "builds": [
     {
+      "build": 77,
+      "date": "2026-12-20",
+      "items": [
+        "Rundere Ecken (Radius 12) für Tabs, Pins, Adressleiste und Eingabefelder.",
+        "Mini-Fenster für externe Links im Stil von Phis Kiosk: schmale Kopfleiste, Adressfeld wie im Hauptfenster, Link kopieren und „Im Hauptfenster öffnen“.",
+        "Die Fensterknöpfe (Ampel) sitzen im Mini-Fenster mittig in der Kopfleiste."
+      ]
+    },
+    {
       "build": 76,
       "date": "2026-12-20",
       "items": [
