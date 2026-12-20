@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 75,
+      "date": "2026-12-20",
+      "items": [
+        "Seitenleiste: Chat-Einträge, die Umschaltleiste (Claude, GPT, Jira, Wiki), Anruf- und Audiozeilen und der Slack-Status sind jetzt so hoch wie Heliums Menü-Knopf und haben einheitliche Abstände."
+      ]
+    },
+    {
       "build": 74,
       "date": "2026-12-18",
       "items": [
