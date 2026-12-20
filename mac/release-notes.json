@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 76,
+      "date": "2026-12-20",
+      "items": [
+        "Eingeklappte Seitenleiste: Claude, ChatGPT, Jira und Wiki erscheinen jetzt als Icons und öffnen per Klick ihren Chat-Tab."
+      ]
+    },
+    {
       "build": 75,
       "date": "2026-12-20",
       "items": [
