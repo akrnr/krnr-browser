@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 81,
+      "date": "2026-12-21",
+      "items": [
+        "Glas-Effekt: 20 % schwächere Einfärbung, der Hintergrund scheint klarer durch."
+      ]
+    },
+    {
       "build": 80,
       "date": "2026-12-21",
       "items": [
