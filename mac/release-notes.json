@@ -1,6 +1,14 @@
 {
   "builds": [
     {
+      "build": 79,
+      "date": "2026-12-21",
+      "items": [
+        "Glas-Effekt ab macOS 26 als echtes Liquid Glass: die Seitenleiste zeigt deutlich, was dahinter liegt, und bleibt lesbar.",
+        "Aktiver Tab: die Rundungen zur Seite hin zeigen auf dem Glas keine grauen Kreise mehr."
+      ]
+    },
+    {
       "build": 78,
       "date": "2026-12-21",
       "items": [
