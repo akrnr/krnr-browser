@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 80,
+      "date": "2026-12-21",
+      "items": [
+        "Aktiver Tab: keine kleinen Punkte mehr an der Ober- und Unterkante beim Übergang zur Seite."
+      ]
+    },
+    {
       "build": 79,
       "date": "2026-12-21",
       "items": [

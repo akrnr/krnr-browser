@@ -3,12 +3,12 @@
   <channel>
     <title>krnr Browser</title>
     <item>
-      <title>krnr Browser 0.23.3.1 (79)</title>
-      <pubDate>Mon, 21 Dec 2026 12:42:02 +0000</pubDate>
-      <sparkle:version>79</sparkle:version>
+      <title>krnr Browser 0.23.3.1 (80)</title>
+      <pubDate>Mon, 21 Dec 2026 13:18:17 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
       <sparkle:shortVersionString>0.23.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/akrnr/krnr-browser/releases/download/v79/krnr-Browser-79.dmg" type="application/octet-stream" sparkle:edSignature="xQEeIid0J7kgoZyAzE+kdCZPsTahRQXdN0olGtEK8iOvWsnzE1GJsTwtFeEdl/tJ8cVJgpXx0Sqch1FcN6ooAQ==" length="122426462" />
+      <enclosure url="https://github.com/akrnr/krnr-browser/releases/download/v80/krnr-Browser-80.dmg" type="application/octet-stream" sparkle:edSignature="EBZr7KbZ9KxsPW0CqNhfzJrH2YZslyXB7ayHsjkzAqcUVbKEATwzpeQuJo1fn6GahswdT+O3WpqEqybvM2SCDA==" length="122513276" />
     </item>
   </channel>
 </rss>
