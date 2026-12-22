@@ -1,6 +1,14 @@
 {
   "builds": [
     {
+      "build": 83,
+      "date": "2026-12-21",
+      "items": [
+        "Update auf Helium 0.23.4.1 und Chromium 159.0.8154.112.",
+        "Container: leere neue Tabs behalten ihren Container (Fix aus Helium)."
+      ]
+    },
+    {
       "build": 82,
       "date": "2026-12-21",
       "items": [
