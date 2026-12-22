@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 84,
+      "date": "2026-12-22",
+      "items": [
+        "Weniger Akkuverbrauch: Tab-Übergang und Medienleiste arbeiten nur noch, wenn sich etwas ändert. Die Last im Leerlauf sinkt dadurch um gut 80 % (Tab-Übergang eingeschaltet)."
+      ]
+    },
+    {
       "build": 83,
       "date": "2026-12-21",
       "items": [
