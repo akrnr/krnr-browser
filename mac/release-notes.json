@@ -1,6 +1,16 @@
 {
   "builds": [
     {
+      "build": 85,
+      "date": "2026-12-26",
+      "items": [
+        "Neu: Stapel. Ein Haupt-Tab (z. B. ein Jira-Board) sammelt die daraus geöffneten Tabs unter sich. Rechtsklick auf einen Tab → „Als Haupt-Tab eines neuen Stapels verwenden“.",
+        "Stapel: Das erste × entlädt einen Tab, das zweite entfernt ihn. Bereits offene Seiten werden angezeigt statt doppelt geöffnet.",
+        "Mehrere Stapel lassen sich gemeinsam auf eine Zeile einklappen. Es ist immer nur einer offen (abschaltbar in den krnr-Einstellungen).",
+        "Angeheftete Ordner behalten ihre Markierung nach einem Neustart."
+      ]
+    },
+    {
       "build": 84,
       "date": "2026-12-22",
       "items": [
