@@ -1,6 +1,15 @@
 {
   "builds": [
     {
+      "build": 86,
+      "date": "2026-12-28",
+      "items": [
+        "Neu: ⌘Z macht Änderungen in der Seitenleiste rückgängig: geschlossene Tabs, gelöste Pins und Ordner, Verschieben, Reihenfolge, Namen und Symbole. ⇧⌘Z wiederholt sie. In Textfeldern gilt ⌘Z weiter für den Text.",
+        "Neu: Eigene Symbole für Tabs und Pins. Rechtsklick → „Symbol ändern …“, zur Wahl stehen Symbole und Emojis.",
+        "Neu: Archiv für lose Tabs, die länger nicht benutzt wurden (anfangs aus). Einschalten unter krnr-Einstellungen → Ordner & Tabs, zu finden unter Verlauf → „Archivierte Tabs …“. Pins, Ordner und Stapel bleiben unberührt."
+      ]
+    },
+    {
       "build": 85,
       "date": "2026-12-26",
       "items": [
