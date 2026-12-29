@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 87,
+      "date": "2026-12-29",
+      "items": [
+        "Behoben: Build 86 stürzte beim Start ab, sobald das Fenster in den Vordergrund kam. Auslöser war der neue Menüeintrag „Archivierte Tabs …“."
+      ]
+    },
+    {
       "build": 86,
       "date": "2026-12-28",
       "items": [
