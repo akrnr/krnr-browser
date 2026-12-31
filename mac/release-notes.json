@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 88,
+      "date": "2026-12-31",
+      "items": [
+        "Neu: Farbschema „Aurora“ in Hell und Dunkel, wie in der iOS-App: ein sanfter Farbverlauf hinter dem Fenster, Tabs und Adressfeld als Milchglas. Auswahl unter krnr-Einstellungen → Farbschema."
+      ]
+    },
+    {
       "build": 87,
       "date": "2026-12-29",
       "items": [
