@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 90,
+      "date": "2026-12-31",
+      "items": [
+        "Behoben: Im Dunkelmodus wurde das Adressfeld weiß, wenn eine Seite Weiß als Farbe meldet, im Mini-Browser und im Hauptfenster. Es bleibt jetzt dunkel."
+      ]
+    },
+    {
       "build": 89,
       "date": "2026-12-31",
       "items": [
