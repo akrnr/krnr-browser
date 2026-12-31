@@ -1,6 +1,13 @@
 {
   "builds": [
     {
+      "build": 89,
+      "date": "2026-12-31",
+      "items": [
+        "Behoben: Im Farbschema „Aurora“ lag der Farbverlauf über dem Browser und verdeckte das ganze Fenster."
+      ]
+    },
+    {
       "build": 88,
       "date": "2026-12-31",
       "items": [
