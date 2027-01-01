@@ -1,6 +1,15 @@
 {
   "builds": [
     {
+      "build": 91,
+      "date": "2027-01-01",
+      "items": [
+        "Neu: Die Knöpfe für Claude und GPT haben ihre eigene Farbe wie in der iOS-App. Ist die Seite offen, ist der Knopf gefüllt.",
+        "Behoben: In der schmalen Leiste verschwand der aktive Tab, wenn sein Ordner nach der Auswahl zuklappte. Er bleibt jetzt unter dem Ordner sichtbar.",
+        "Behoben: Klappte die schmale Leiste über der Seite aus, war der Bereich hinter Fensterknöpfen und Adressfeld bei Aurora durchsichtig."
+      ]
+    },
+    {
       "build": 90,
       "date": "2026-12-31",
       "items": [
